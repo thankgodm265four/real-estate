@@ -1,0 +1,37 @@
+---
+import Navbar from '../components/Navbar.jsx';
+import Hero from '../components/Hero.jsx';
+import DiscoverProperties from '../components/DiscoverProperties.jsx';
+import PropertyListingGrid from '../components/PropertyListingGrid.jsx';
+import FAQSection from '../components/FAQSection.jsx';
+import TestimonialSlider from '../components/TestimonialSlider.jsx';
+import HeroAndContactSection from '../components/HeroAndContactSection.jsx';
+import ScrollToTop from '../components/ScrollToTop.jsx';
+import Footer from '../components/Footer.jsx';
+import '../styles/global.css';
+
+const pageTitle = 'EverGreen - Build Your Future, One Property at a Time';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content="Find your dream property with EverGreen Real Estate. Browse premium homes, apartments, and luxury estates with expert guidance." />
+    <title>{pageTitle}</title>
+  </head>
+  <body class="scroll-smooth">
+    <Navbar client:load />
+    <Hero client:load />
+    <DiscoverProperties client:load />
+    <PropertyListingGrid client:load />
+    <FAQSection client:load />
+    <TestimonialSlider client:load />
+    <HeroAndContactSection client:load />
+    <ScrollToTop client:load />
+    <Footer client:load />
+  </body>
+</html>

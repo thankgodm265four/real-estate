@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Downtown Penthouse",
+    "price": 1250000,
+    "location": "Downtown Manhattan, NY",
+    "image": "https://images.unsplash.com/photo-1512917774080-9b274b3d0f9d?w=500&h=400&fit=crop",
+    "description": "Luxury penthouse with panoramic city views, high-end finishes, and state-of-the-art amenities.",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2500
+  },
+  {
+    "id": 2,
+    "title": "Suburban Family Home",
+    "price": 550000,
+    "location": "Brooklyn Heights, NY",
+    "image": "https://images.unsplash.com/photo-1570129477492-45a003537e1f?w=500&h=400&fit=crop",
+    "description": "Charming family home with spacious backyard, updated kitchen, and excellent schools nearby.",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3200
+  },
+  {
+    "id": 3,
+    "title": "Beachfront Villa",
+    "price": 2100000,
+    "location": "Miami Beach, FL",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=400&fit=crop",
+    "description": "Stunning beachfront property with private beach access, infinity pool, and resort-style living.",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 4800
+  },
+  {
+    "id": 4,
+    "title": "Cozy Studio Apartment",
+    "price": 350000,
+    "location": "Upper West Side, NY",
+    "image": "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=500&h=400&fit=crop",
+    "description": "Perfect starter apartment with modern amenities, excellent location, and easy access to transit.",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 600
+  },
+  {
+    "id": 5,
+    "title": "Mountain Lodge",
+    "price": 850000,
+    "location": "Aspen, CO",
+    "image": "https://images.unsplash.com/photo-1571896349842-54f4422d4dc1?w=500&h=400&fit=crop",
+    "description": "Rustic mountain lodge with breathtaking views, fireplace, and outdoor entertainment areas.",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 3000
+  },
+  {
+    "id": 6,
+    "title": "Urban Loft",
+    "price": 750000,
+    "location": "Los Angeles, CA",
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=500&h=400&fit=crop",
+    "description": "Trendy industrial loft with exposed brick, high ceilings, and modern finishes in a vibrant neighborhood.",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1800
+  }
+]
